@@ -29,11 +29,11 @@
 
 ## 📊 Estatísticas
 
-![Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=dark)
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=dark)
+![Stats](https://github-readme-stats.vercel.app/api?username=Igor-Moraes&show_icons=true&theme=dark)
+![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=Igor-Moraes&layout=compact&theme=dark)
 
 ## 🔗 Redes
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/igor-carvalho-de-moraes-651642352)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-carvalho-de-moraes-651642352/?trk=opento_sprofile_goalscard)
 
 <!--
 **Igor-Moraes/Igor-Moraes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

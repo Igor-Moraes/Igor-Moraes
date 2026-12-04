@@ -9,13 +9,14 @@
   <a href="#contato"><img src="https://img.shields.io/badge/Contato-C4B5FD?style=for-the-badge&labelColor=0B1530" alt="Contato" /></a>
 </p>
 
-
+<a id="sobre-mim"></a>
 ## 🚀 Sobre mim
 - 🎓 Cursando Sistemas de Informação na faculdade Doctum Cataguases
 - 🌱 Estudando React no momento
 - 🗄️ Interesse em banco de dados (PostgreSQL e MySQL)
 - 📫 Contato: igorcdemoraes@gmail.com
 
+<a id="stacks"></a>
 ## 🛠️ Stacks
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -27,27 +28,14 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+<a id="projetos-em-destaque"></a>
 ## 📌 Projetos em destaque
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Projeto-Academia Fitness](https://github.com/Igor-Moraes/Projeto-Academia-Fitness.git) | Site para gerenciar uma academia fictícia | JavaScript, PHP , MySQL , HTML e CSS |
-| [Banco-Complexo-Maromba](https://github.com/Igor-Moraes/Banco_Complexo_Maromba.git) | Migração do banco de dados do Projeto-Academia-Fitness para PostgresSQL  | PostgreSQL |
+| [Projeto-Academia Fitness](https://github.com/Igor-Moraes/Projeto-Academia-Fitness.git) | Site para gerenciar uma academia fictícia | JavaScript, PHP, MySQL, HTML e CSS |
+| [Banco-Complexo-Maromba](https://github.com/Igor-Moraes/Banco_Complexo_Maromba.git) | Migração do banco de dados do Projeto-Academia-Fitness para PostgreSQL | PostgreSQL |
 
+<a id="contato"></a>
 ## 🔗 Redes
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-carvalho-de-moraes-651642352/?trk=opento_sprofile_goalscard)
-
-<!--
-**Igor-Moraes/Igor-Moraes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->

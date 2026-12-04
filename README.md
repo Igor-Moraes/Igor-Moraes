@@ -26,7 +26,7 @@
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [Projeto-Academia Fitness](https://github.com/Igor-Moraes/Projeto-Academia-Fitness.git) | Site para gerenciar uma academia fictícia | JavaScript, PHP , MySQL , HTML e CSS |
-| [Banco-Complexo-Maromba]([https://github.com/seu-usuario/repo](https://github.com/Igor-Moraes/Banco_Complexo_Maromba.git)) | Migração do banco de dados do Projeto-Academia-Fitness para PostgresSQL  | PostgreSQL |
+| [Banco-Complexo-Maromba](https://github.com/Igor-Moraes/Banco_Complexo_Maromba.git) | Migração do banco de dados do Projeto-Academia-Fitness para PostgresSQL  | PostgreSQL |
 
 ## 🔗 Redes
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-carvalho-de-moraes-651642352/?trk=opento_sprofile_goalscard)

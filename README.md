@@ -1,13 +1,19 @@
-<h1 align="center">Olá, eu sou o Igor Moraes 👋</h1>
+<p align="center">
+  <img src="./header.svg" alt="Igor Carvalho" width="100%" />
+</p>
 
 <p align="center">
-  Estudante de Sistemas de Informação • Desenvolvedor em formação com muita vontade de aprender e proatividade.
+  <a href="#sobre-mim"><img src="https://img.shields.io/badge/Sobre-22D3EE?style=for-the-badge&labelColor=0B1530" alt="Sobre" /></a>
+  <a href="#stacks"><img src="https://img.shields.io/badge/Stacks-67E8F9?style=for-the-badge&labelColor=0B1530" alt="Stacks" /></a>
+  <a href="#projetos-em-destaque"><img src="https://img.shields.io/badge/Projetos-A78BFA?style=for-the-badge&labelColor=0B1530" alt="Projetos" /></a>
+  <a href="#contato"><img src="https://img.shields.io/badge/Contato-C4B5FD?style=for-the-badge&labelColor=0B1530" alt="Contato" /></a>
 </p>
+
 
 ## 🚀 Sobre mim
 - 🎓 Cursando Sistemas de Informação na faculdade Doctum Cataguases
 - 🌱 Estudando React no momento
-- 🗄️ Interesse em banco de dados (PostgreSQL)
+- 🗄️ Interesse em banco de dados (PostgreSQL e MySQL)
 - 📫 Contato: igorcdemoraes@gmail.com
 
 ## 🛠️ Stacks
